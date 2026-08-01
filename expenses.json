@@ -1,16 +1,1 @@
-[
-    {
-        "id": 2,
-        "title": "Movie",
-        "amount": 500.0,
-        "category": "Entertainment",
-        "date": "2026-08-01"
-    },
-    {
-        "id": 3,
-        "title": "Lunch",
-        "amount": 250.0,
-        "category": "Food",
-        "date": "2026-08-01"
-    }
-]
+[]
